@@ -1,0 +1,154 @@
+-- ============================================================================
+-- Olist Delivery Performance & Customer Retention Analysis
+-- File: dax_measures.dax
+-- Purpose: Copy-paste DAX measures for Power BI Desktop (connected to the
+--          SQLite/CSV cleaned tables exported to data/processed/).
+-- ============================================================================
+
+-- ------------------- CORE VOLUME & REVENUE MEASURES -------------------------
+Total Orders =
+DISTINCTCOUNT(orders_clean[order_id])
+
+Unique Customers =
+DISTINCTCOUNT(orders_clean[customer_unique_id])
+
+Delivered Orders =
+CALCULATE(
+    [Total Orders],
+    orders_clean[order_status] = "delivered"
+)
+
+Cancelled Orders =
+CALCULATE(
+    [Total Orders],
+    orders_clean[order_status] IN {"canceled", "unavailable"}
+)
+
+Cancellation Rate % =
+DIVIDE([Cancelled Orders], [Total Orders], 0)
+
+Total GMV =
+SUM(orders_clean[order_revenue])
+
+Avg Order Value =
+DIVIDE([Total GMV], [Total Orders], 0)
+
+-- ------------------- DELIVERY SLA & DELAY MEASURES --------------------------
+Late Orders =
+CALCULATE(
+    [Delivered Orders],
+    orders_clean[is_late] = 1
+)
+
+On-Time Orders =
+CALCULATE(
+    [Delivered Orders],
+    orders_clean[is_late] = 0
+)
+
+Late Delivery Rate % =
+DIVIDE([Late Orders], [Delivered Orders], 0)
+
+On-Time Delivery Rate % =
+1 - [Late Delivery Rate %]
+
+Avg Actual Delivery Days =
+AVERAGEX(
+    FILTER(orders_clean, orders_clean[order_status] = "delivered"),
+    orders_clean[actual_delivery_days]
+)
+
+Avg Estimated Delivery Days =
+AVERAGEX(
+    FILTER(orders_clean, orders_clean[order_status] = "delivered"),
+    orders_clean[estimated_delivery_days]
+)
+
+Avg Days Late (Delayed Only) =
+CALCULATE(
+    AVERAGE(orders_clean[delay_days]),
+    orders_clean[is_late] = 1
+)
+
+Avg Seller Handling Days =
+AVERAGE(orders_clean[seller_handling_days])
+
+Avg Carrier Transit Days =
+AVERAGE(orders_clean[carrier_transit_days])
+
+SLA Buffer Accuracy (Days) =
+[Avg Estimated Delivery Days] - [Avg Actual Delivery Days]
+
+-- ------------------- REVENUE AT RISK MEASURES -------------------------------
+Delayed Order Revenue =
+CALCULATE(
+    [Total GMV],
+    orders_clean[is_late] = 1
+)
+
+Cancelled Order Revenue =
+CALCULATE(
+    [Total GMV],
+    orders_clean[order_status] IN {"canceled", "unavailable"}
+)
+
+Total Revenue at Risk =
+[Delayed Order Revenue] + [Cancelled Order Revenue]
+
+GMV at Risk % =
+DIVIDE([Total Revenue at Risk], [Total GMV], 0)
+
+-- ------------------- CUSTOMER EXPERIENCE & RATING ---------------------------
+Avg Review Score =
+AVERAGE(orders_clean[review_score])
+
+Avg Review (On-Time) =
+CALCULATE([Avg Review Score], orders_clean[is_late] = 0)
+
+Avg Review (Late) =
+CALCULATE([Avg Review Score], orders_clean[is_late] = 1)
+
+Rating Penalty (Late vs On-Time) =
+[Avg Review (Late)] - [Avg Review (On-Time)]
+
+1-Star Review % =
+DIVIDE(
+    CALCULATE(COUNTROWS(orders_clean), orders_clean[review_score] = 1),
+    CALCULATE(COUNTROWS(orders_clean), NOT(ISBLANK(orders_clean[review_score]))),
+    0
+)
+
+-- ------------------- CUSTOMER RETENTION & RFM -------------------------------
+Repeat Customers =
+CALCULATE(
+    DISTINCTCOUNT(customer_rfm[customer_unique_id]),
+    customer_rfm[frequency] >= 2
+)
+
+Repeat Customer Rate % =
+DIVIDE([Repeat Customers], DISTINCTCOUNT(customer_rfm[customer_unique_id]), 0)
+
+At-Risk Customers =
+CALCULATE(
+    DISTINCTCOUNT(customer_rfm[customer_unique_id]),
+    customer_rfm[customer_segment] IN {
+        "At Risk (Repeat Buyer)",
+        "High Churn Risk (Service Burned)"
+    }
+)
+
+At-Risk Revenue Potential =
+CALCULATE(
+    SUM(customer_rfm[monetary]),
+    customer_rfm[customer_segment] IN {
+        "At Risk (Repeat Buyer)",
+        "High Churn Risk (Service Burned)"
+    }
+)
+
+-- ------------------- TIME INTELLIGENCE (MoM) --------------------------------
+Late Rate MoM (pp) =
+VAR PrevMonthLate =
+    CALCULATE([Late Delivery Rate %], DATEADD(DimDate[Date], -1, MONTH))
+RETURN
+    IF(NOT(ISBLANK(PrevMonthLate)), [Late Delivery Rate %] - PrevMonthLate, BLANK())

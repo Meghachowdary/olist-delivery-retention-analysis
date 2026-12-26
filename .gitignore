@@ -1,0 +1,34 @@
+# Python & Matplotlib cache
+__pycache__/
+*.py[cod]
+.mpl_cache/
+.venv/
+venv/
+.env
+
+# Large / reproducible datasets (regenerate via `python run_all.py`)
+data/raw/*.csv
+data/raw/DATA_SOURCE.txt
+data/processed/olist.db
+data/processed/orders_clean.csv
+data/processed/customer_rfm.csv
+data/processed/priority_retention_list.csv
+
+# Keep summary analytical CSVs so portfolio viewers can inspect outputs directly
+!data/processed/city_delays.csv
+!data/processed/state_delays.csv
+!data/processed/delay_vs_ratings.csv
+!data/processed/seller_performance.csv
+!data/processed/shipping_lanes.csv
+!data/processed/monthly_trend.csv
+!data/processed/category_risk.csv
+!data/processed/monthly_cohort_retention.csv
+!data/processed/first_order_repeat_impact.csv
+!data/processed/data_quality_audit.csv
+!data/processed/summary_metrics.json
+
+# OS / IDE artifacts
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

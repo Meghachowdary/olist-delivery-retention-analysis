@@ -1,0 +1,8 @@
+delivery_bucket,reviewed_orders,avg_review_score,pct_1_star,pct_low_1_2,pct_5_star,share_pct
+1. Very Early (7+d early),9847,4.55,1.97,3.9,70.9,42.45
+2. Early (1-6d early),7625,4.43,2.77,5.61,65.1,32.87
+3. On Time (same day),843,4.25,2.49,7.35,55.16,3.63
+4. Slightly Late (1-3d),1890,3.21,18.62,31.69,25.19,8.15
+5. Moderately Late (4-7d),1414,2.33,40.38,59.9,10.47,6.1
+6. Very Late (8-14d),1025,1.77,59.9,78.15,4.68,4.42
+7. Severely Late (15+d),551,1.34,77.5,91.65,0.54,2.38

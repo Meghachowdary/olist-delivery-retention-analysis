@@ -1,0 +1,141 @@
+seller_id,seller_state,seller_city,delivered_orders,late_orders,late_rate_pct,avg_seller_handling_days,pct_missed_ship_limit,avg_carrier_transit_days,avg_review_score,seller_gmv,late_gmv,primary_delay_driver
+cc532241369aac8e7063b80524f48185,SP,sao paulo,50,28,56.0,10.9,100.0,11.22,3.26,9810.53,5017.78,Seller Dispatch Bottleneck
+703c94201db92f53e8c2e50180edd86c,SP,santos,118,65,55.08,10.12,100.0,12.69,3.35,21613.35,11915.54,Both Seller & Carrier
+6f94ba36973c7b826b086b47a35ea215,RJ,niteroi,62,34,54.84,9.32,100.0,13.59,3.44,11809.88,6512.37,Both Seller & Carrier
+4ccae63ac761d11d50f9c30d83b5d7c2,SC,blumenau,92,50,54.35,9.61,100.0,12.5,3.07,16181.05,8908.59,Both Seller & Carrier
+3bd69bdbd3d411d1e407f4c5592fbc0b,SP,ribeirao preto,228,123,53.95,10.96,100.0,11.09,3.29,41913.95,21167.98,Seller Dispatch Bottleneck
+f3f399f5222bc6e82b4aa37afa0c860b,RJ,nova iguacu,140,72,51.43,9.62,100.0,13.01,3.38,26072.42,14188.78,Both Seller & Carrier
+eeb44f734a39ac3ef5fbb2eb7018a756,MG,juiz de fora,118,58,49.15,9.16,100.0,13.03,3.42,25836.0,12802.55,Both Seller & Carrier
+85af8164e8ef006aaf7166b316e3a82e,GO,anapolis,61,29,47.54,8.47,100.0,15.42,3.46,12032.08,6137.55,Both Seller & Carrier
+da6ca7bb232500295faa1e0793dd8ef0,SC,joinville,159,75,47.17,9.05,100.0,12.75,3.41,30644.47,13576.33,Both Seller & Carrier
+40694ac07bd9b2941a602fe368319442,BA,vitoria da conquista,217,100,46.08,8.28,100.0,12.51,3.52,41155.99,18992.25,Both Seller & Carrier
+329f3d45ab44aef20753774fb307f6e6,RJ,niteroi,644,290,45.03,8.49,100.0,12.31,3.52,125658.8,58014.86,Both Seller & Carrier
+94720617a960fde270f27fd1253743e0,PR,curitiba,98,44,44.9,8.41,100.0,11.8,3.82,19177.01,8956.57,Seller Dispatch Bottleneck
+ae49dd1f2c76615b9dd2cd9142ea2c69,SC,florianopolis,24,10,41.67,4.86,45.83,12.07,4.04,4829.73,1791.76,Both Seller & Carrier
+f58f8d0032e0b54d239ad555c4d252d6,SP,guarulhos,80,32,40.0,10.33,100.0,9.93,3.72,14483.31,6224.17,Seller Dispatch Bottleneck
+ceb1e287d8c8bdbf044fcf96fb254380,SP,campinas,92,36,39.13,8.76,100.0,12.8,3.77,16712.58,6304.72,Both Seller & Carrier
+dadad5006acf63de02b54972a1849040,PR,curitiba,172,66,38.37,7.35,100.0,13.08,3.67,33263.34,13000.3,Both Seller & Carrier
+40fe51b159f5c44e1076c86e3b15dd71,SP,sao paulo,55,21,38.18,7.35,100.0,13.19,3.82,10241.35,4065.0,Both Seller & Carrier
+a333d4cc2c2305b9fa976167f6d51011,SP,ribeirao preto,40,15,37.5,4.19,25.0,15.98,3.75,7582.55,2819.42,Both Seller & Carrier
+35ecc9db253e3a1855781c27e3847931,SP,santos,375,139,37.07,8.13,100.0,11.83,3.6,74547.15,25871.09,Seller Dispatch Bottleneck
+ae2311e6038e8d6cfe2fd6064fe2ea74,SP,campinas,27,10,37.04,8.66,100.0,9.97,3.52,5284.13,1999.29,Seller Dispatch Bottleneck
+9353fb0efa39b8d031c137db33fbfaf2,SP,campinas,981,340,34.66,7.94,100.0,11.43,3.71,189266.02,68744.58,Seller Dispatch Bottleneck
+d9b02434833081034a89a560c9376672,SP,campinas,89,28,31.46,6.57,95.51,12.28,3.76,16924.67,5645.93,Both Seller & Carrier
+03c7690b1ab8686af928d3ded7cf11e7,SP,sao paulo,233,73,31.33,7.89,100.0,11.54,3.81,44916.84,14086.69,Seller Dispatch Bottleneck
+8056f8d13c87cd58b06a960e6e66cd5e,MG,belo horizonte,79,24,30.38,7.88,100.0,11.81,3.78,17107.45,5212.73,Seller Dispatch Bottleneck
+0f7a7bba0127898324f0217620bd1cbc,SC,joinville,99,29,29.29,5.01,52.53,13.06,3.8,18947.05,5580.01,Both Seller & Carrier
+8b9e4d4bca840428a11829e07fc457ad,SP,guarulhos,115,33,28.7,5.46,66.09,12.77,3.96,23302.56,6642.09,Both Seller & Carrier
+966f5fdbb183e662923ebe8141eb1069,SP,campinas,33,9,27.27,4.3,21.21,15.48,3.76,6623.98,2248.17,Carrier Transit Bottleneck
+98b34e8cb5091b58aedf75c977db4228,GO,anapolis,98,26,26.53,3.53,9.18,12.2,3.8,17626.46,5023.13,Carrier Transit Bottleneck
+a2648f0d627350c4480dcdd0535cd079,BA,feira de santana,141,37,26.24,4.6,40.43,12.26,3.94,26737.2,7390.72,Both Seller & Carrier
+0e55ae143521f0a84669bc81b535a572,RS,canoas,74,19,25.68,4.63,36.49,12.82,4.05,14212.04,4552.74,Both Seller & Carrier
+1c64e3fcd1da3916c3e929189a2e3976,RS,porto alegre,207,52,25.12,5.07,58.94,12.91,4.01,38150.71,9647.78,Both Seller & Carrier
+d389eda15b34ccbe5a58542edd251bdf,PR,curitiba,200,47,23.5,3.64,9.0,12.81,3.98,39944.06,10087.57,Carrier Transit Bottleneck
+74b98fda1ccc9b4c2cad12412ebc5710,PR,maringa,162,38,23.46,2.94,6.17,13.21,4.03,32999.79,7021.42,Carrier Transit Bottleneck
+4172216ec36dc5a8f67c6d2e524be183,RJ,rio de janeiro,137,32,23.36,3.12,4.38,12.5,4.02,27823.93,6696.94,Carrier Transit Bottleneck
+118c84690716485ce278cb42f290e603,SC,blumenau,208,48,23.08,5.21,57.69,11.71,4.04,39210.39,10226.36,Seller Dispatch Bottleneck
+7fe42f42cdd16b3991b474511f249151,PR,maringa,53,12,22.64,2.12,0.0,14.79,3.79,10859.13,2891.33,Carrier Transit Bottleneck
+c00fa4b8c489a1b8e6270942255df28d,SP,campinas,68,15,22.06,2.71,4.41,13.42,3.88,13418.03,2721.66,Carrier Transit Bottleneck
+3df67f4b32b1aad10469d747b79c545f,PR,maringa,28,6,21.43,2.74,3.57,13.35,3.79,5850.68,1259.58,Carrier Transit Bottleneck
+a1b3b9a17b49964ce3d0db8d68221921,SP,ribeirao preto,24,5,20.83,2.09,0.0,12.89,4.21,5061.62,1517.92,Carrier Transit Bottleneck
+3620f56673b3be2d657014147d219a54,RS,caxias do sul,204,42,20.59,3.22,7.35,12.61,4.1,41442.88,7678.18,Carrier Transit Bottleneck
+33d45bdd58fc2438bd930ef240fc8fde,SP,sao paulo,68,14,20.59,7.83,100.0,10.72,3.9,13337.91,2978.24,Seller Dispatch Bottleneck
+5af8d66458e311b12426f25e0b7a8679,SP,guarulhos,44,9,20.45,2.02,0.0,12.71,3.93,9118.79,2267.69,Carrier Transit Bottleneck
+543f26e56687f6d7e19b9e9be16aa72f,GO,goiania,99,20,20.2,4.07,15.15,12.54,4.17,19277.06,4127.47,Carrier Transit Bottleneck
+18b2c5a8023d1fcb00a08efed2e165e2,SP,guarulhos,269,54,20.07,3.31,8.92,12.92,3.96,57017.86,11581.52,Carrier Transit Bottleneck
+ec2faf31f6bd2b4ce2a940ccc1302bc2,RS,canoas,130,26,20.0,2.42,3.08,13.55,4.12,24132.59,5216.09,Carrier Transit Bottleneck
+33413c56e403e69cdc307e3d3737d813,BA,salvador,141,28,19.86,3.27,7.8,12.34,4.23,24675.34,4602.42,Carrier Transit Bottleneck
+525f15e27983022214fd437e637fd7d9,MG,juiz de fora,168,33,19.64,4.05,14.88,12.61,4.02,31255.81,5758.81,Carrier Transit Bottleneck
+1c0b6accc59f98763810ca56388f0725,PR,londrina,63,12,19.05,2.36,1.59,14.27,3.95,12677.77,2320.6,Carrier Transit Bottleneck
+12184411ea2edaa3609f604594ff34e6,MG,belo horizonte,447,85,19.02,2.48,2.24,12.64,4.04,87216.39,16506.95,Carrier Transit Bottleneck
+148f94981f3c153fe3b09ae5759b06a0,SP,ribeirao preto,64,12,18.75,3.27,10.94,12.21,4.2,13650.37,2492.31,Carrier Transit Bottleneck
+920ba3bd9b023ebf0912614e24775c53,MG,uberlandia,219,41,18.72,2.7,4.11,12.15,4.17,42383.0,7201.82,Carrier Transit Bottleneck
+cab58c95d44b3eae2b4783e35a211367,PR,curitiba,492,92,18.7,2.86,3.25,12.7,4.17,96338.8,19710.81,Carrier Transit Bottleneck
+d9f300365d6d54aed6304891bc3e88ed,RJ,niteroi,107,20,18.69,3.24,6.54,12.71,4.02,22388.18,4847.98,Carrier Transit Bottleneck
+120a2ca72c7097e306effc7c7f725b4c,SP,sao paulo,97,18,18.56,2.31,1.03,12.69,4.23,20267.1,4424.79,Carrier Transit Bottleneck
+d84d6b1d194414ffda0fff7838d104ab,GO,aparecida de goiania,92,17,18.48,2.78,3.26,12.72,4.12,16149.31,2748.16,Carrier Transit Bottleneck
+8212e108538b11e2154cba519f4126e4,SP,santos,103,19,18.45,2.33,1.94,12.97,4.12,19686.14,3749.0,Carrier Transit Bottleneck
+f412e0b6c1d027b55bd037440a41537a,SP,guarulhos,103,19,18.45,1.83,0.0,12.91,4.22,19910.9,3513.16,Carrier Transit Bottleneck
+6a58e610ccc9b80c3bf22004770679c9,RJ,duque de caxias,76,14,18.42,1.67,1.32,12.53,4.12,14923.58,2755.24,Carrier Transit Bottleneck
+65cda96d51b609642e3baea01380f17f,SP,sao paulo,93,17,18.28,2.36,1.08,11.41,4.18,16617.01,3351.18,SLA Too Tight / Normal
+b06df5fa59a3ad902a02fcb49f746384,PR,maringa,138,25,18.12,2.14,0.72,12.75,4.18,29794.35,5803.21,Carrier Transit Bottleneck
+135a7670a99af85759ac7f71e85bb08a,SP,guarulhos,284,51,17.96,2.84,5.28,12.31,4.21,53947.9,9826.17,Carrier Transit Bottleneck
+c0c9512922fc4b3e4711b3bd2af074c6,SP,campinas,447,80,17.9,3.01,5.37,12.41,4.11,90417.91,15996.33,Carrier Transit Bottleneck
+93053565f67eaedcf05f1677761975e0,SP,campinas,73,13,17.81,2.57,0.0,14.43,4.12,14011.5,2208.91,Carrier Transit Bottleneck
+3cf1320c09215b19cf44957c3535a968,SP,ribeirao preto,169,30,17.75,4.42,29.59,11.78,4.18,32188.25,5320.95,Both Seller & Carrier
+504c8db37c0bb46da6d94576e69ac11d,RJ,duque de caxias,96,17,17.71,2.24,2.08,11.08,4.28,17016.26,2803.47,SLA Too Tight / Normal
+b9f7e48794926c05161c7f4ce9fe772d,SP,guarulhos,91,16,17.58,1.59,2.2,12.4,4.14,16909.1,3050.63,Carrier Transit Bottleneck
+9f533e7aa07226106bd4c27f0647e185,RJ,rio de janeiro,75,13,17.33,2.91,4.0,11.73,4.23,13884.66,2410.13,SLA Too Tight / Normal
+5227dd67817f5492ee2b4f6cc1fe5eb2,PR,curitiba,301,52,17.28,4.17,27.24,11.48,4.19,59420.19,9971.15,Both Seller & Carrier
+a1b602de04b809956d3b1eaeb08a4be5,SC,florianopolis,116,20,17.24,2.16,0.86,13.34,4.07,23114.69,3992.96,Carrier Transit Bottleneck
+2cd0c82db71072b180db0cf544274d2d,PE,recife,29,5,17.24,3.21,13.79,10.17,4.17,5427.67,786.24,SLA Too Tight / Normal
+30c244a3c0733749fde51f5493006465,SP,sao paulo,1388,239,17.22,3.61,10.66,11.78,4.14,275075.97,46678.44,SLA Too Tight / Normal
+ab645bd9b76a58f9972ddba5349410ca,SP,guarulhos,540,93,17.22,3.24,6.48,12.53,4.14,106559.89,20231.78,Carrier Transit Bottleneck
+08882b7f855ec1c79669216617ecf14b,SP,sao paulo,363,62,17.08,3.04,4.68,11.58,4.2,70655.68,12985.59,SLA Too Tight / Normal
+ad9d996aadf0c3aa679ebac4fd64eb4c,SP,ribeirao preto,394,67,17.01,3.75,13.45,12.08,4.19,72629.18,12964.78,Carrier Transit Bottleneck
+383518068c873fdb7dd44ab4ed1e9952,MG,uberlandia,107,18,16.82,3.38,9.35,11.16,3.97,22053.0,4143.86,SLA Too Tight / Normal
+be584bb38e059110f2dbecb3cd31cee9,BA,feira de santana,60,10,16.67,2.44,1.67,11.18,4.13,11395.19,2036.09,SLA Too Tight / Normal
+f0422190d496ad15dc8046a8998a1deb,SP,guarulhos,42,7,16.67,2.58,9.52,12.12,4.21,8597.78,1221.89,Carrier Transit Bottleneck
+6a0e01c9bec4209e555bad13fa84733c,MG,juiz de fora,197,32,16.24,4.61,39.59,11.77,4.12,39778.81,7569.57,Seller Dispatch Bottleneck
+2fd359861370aea00d451779d9759d6c,SP,santos,93,15,16.13,3.51,7.53,11.74,3.99,18783.89,3776.41,SLA Too Tight / Normal
+bcd0b9f32e2089b585a1d3fc5a4d4fc0,SP,santos,93,15,16.13,2.27,1.08,13.94,4.28,18017.56,3054.08,Carrier Transit Bottleneck
+a00c544b3cbe15aaa6eff20407dfa14d,MG,juiz de fora,62,10,16.13,4.17,19.35,12.81,4.23,12709.93,1773.03,Carrier Transit Bottleneck
+a5bf7d3ceb0e28d621686ea46fe90843,SP,sao paulo,238,38,15.97,2.51,2.52,11.66,4.24,49420.09,7284.72,SLA Too Tight / Normal
+d9561c1770645cde45eb1c86ac853e1e,MG,juiz de fora,234,37,15.81,3.05,6.41,12.11,4.24,45096.84,7712.63,Carrier Transit Bottleneck
+c85643054300d001a7ebabcd4087a877,SP,sao paulo,133,21,15.79,2.68,0.75,11.81,4.26,25404.94,4706.52,SLA Too Tight / Normal
+7c42551bcab7210dc656844b8950f6f8,PR,maringa,146,23,15.75,2.33,1.37,13.16,4.05,27930.5,4294.91,Carrier Transit Bottleneck
+41788108c3f100da3159955400a5bbd6,SP,ribeirao preto,522,82,15.71,2.93,2.68,12.14,4.15,98898.13,18253.23,Carrier Transit Bottleneck
+586b35083839d40f4e7bf0c1b4a250ff,SP,guarulhos,121,19,15.7,2.84,3.31,11.05,4.28,21787.96,3476.14,SLA Too Tight / Normal
+acdf4bda30b43488bc5df25f2ba463f8,SP,santos,71,11,15.49,2.62,4.23,12.43,4.0,12644.79,2148.7,Carrier Transit Bottleneck
+6ccce631c0db2f79da6ce8588f3e9f83,SP,ribeirao preto,123,19,15.45,3.14,6.5,12.73,4.14,23185.23,3388.91,Carrier Transit Bottleneck
+579474ab6ec00f45e7cf857bc1315654,RS,canoas,98,15,15.31,2.33,3.06,12.78,4.15,19312.14,3012.18,Carrier Transit Bottleneck
+9d8f900f570f02692ef858342f2ae865,SP,ribeirao preto,183,28,15.3,3.12,4.37,11.74,4.26,36009.43,5125.03,SLA Too Tight / Normal
+c409205d7db015a2d539aa4adbc465f2,SP,santos,59,9,15.25,4.0,16.95,10.14,4.39,12222.77,2230.78,SLA Too Tight / Normal
+4a0c156f5c195a32726fde0347ab32b7,SP,ribeirao preto,467,71,15.2,2.19,1.07,12.07,4.13,94814.2,16459.97,Carrier Transit Bottleneck
+e3aefd2fff7f2eab7a3022f4c9e6c752,SC,joinville,112,17,15.18,2.47,1.79,12.02,4.29,23394.94,3586.81,Carrier Transit Bottleneck
+53a12905763378975526e8ad203cc1d8,SC,blumenau,40,6,15.0,3.46,5.0,10.36,4.22,7479.97,1718.76,SLA Too Tight / Normal
+9b8c4d995742459c410efc2043ee55bb,SP,guarulhos,167,25,14.97,2.08,0.6,12.09,4.05,32331.65,4540.3,Carrier Transit Bottleneck
+b73068bec093dd5f785c65a485831b0f,SP,sao paulo,127,19,14.96,3.09,4.72,11.79,4.16,26311.46,3286.28,SLA Too Tight / Normal
+e833c8b4ac6e5723e74d9a6c751a0e70,PR,londrina,168,25,14.88,3.4,8.93,12.47,4.2,32824.77,5429.62,Carrier Transit Bottleneck
+7f5f7275780ac19ea25d8f4d491b7d03,SC,blumenau,115,17,14.78,2.16,0.87,12.54,4.25,22998.79,2999.34,Carrier Transit Bottleneck
+9815bd75ec59e3ca49afbd0cf5eb5432,SP,santos,68,10,14.71,3.06,2.94,11.09,4.26,13685.55,1864.22,SLA Too Tight / Normal
+71c48bac2a8f94f4e753f2639b6d170c,SP,guarulhos,34,5,14.71,4.74,41.18,11.84,4.21,7241.94,1062.87,Seller Dispatch Bottleneck
+07edd8e190956a96219ed1e71a145383,SP,guarulhos,48,7,14.58,1.66,0.0,11.84,4.29,8907.34,1590.77,SLA Too Tight / Normal
+edc33a9159e7edd2542d0514a2ba6b30,SP,ribeirao preto,179,26,14.53,3.91,13.41,11.34,4.12,33856.22,5803.33,SLA Too Tight / Normal
+de99ef8573b1094642f4d33605c8d541,SP,santos,372,54,14.52,2.71,1.88,11.35,4.13,75013.61,11676.42,SLA Too Tight / Normal
+1cb48ef0423b57139ca03001fe49fda0,SP,sao paulo,76,11,14.47,2.76,3.95,11.65,4.09,15421.19,3235.42,SLA Too Tight / Normal
+70e688f01044a0101fdcdcfc3b52b3ab,SP,santos,166,24,14.46,3.36,10.84,12.05,4.22,32659.52,4780.15,Carrier Transit Bottleneck
+656f7ba1e8c8b20cbf672d0127c14dd6,SP,sao paulo,223,32,14.35,2.52,3.59,11.36,4.26,44287.38,7323.04,SLA Too Tight / Normal
+a28d5207d6cffe4205ac2da19c6dfe0f,MG,contagem,70,10,14.29,2.57,1.43,12.84,4.24,13819.72,2044.73,Carrier Transit Bottleneck
+8166d18cc2c8629cd1922ce6e66e8e3b,SP,sao paulo,42,6,14.29,3.26,9.52,10.51,4.33,7754.93,1025.29,SLA Too Tight / Normal
+70d6e65c7000e9d4e9da236c1cb44d81,SP,ribeirao preto,852,120,14.08,2.45,1.76,11.63,4.27,166101.4,25324.23,SLA Too Tight / Normal
+106fbefe681287183786f6e58c45a924,SP,guarulhos,277,39,14.08,2.52,2.17,11.29,4.23,52829.01,7477.2,SLA Too Tight / Normal
+5a7e554363a000d6d0e152a1fa5c9c65,ES,serra,94,13,13.83,2.23,1.06,12.85,4.21,18896.49,2184.84,Carrier Transit Bottleneck
+3c9286b59a3b5d7fce5b64afd8997414,SP,campinas,58,8,13.79,2.19,0.0,12.18,4.4,11509.28,1339.01,Carrier Transit Bottleneck
+83549fd6b6ed5559bccbc830a7cecc67,SP,ribeirao preto,102,14,13.73,2.46,1.96,10.91,4.04,18950.97,2939.44,SLA Too Tight / Normal
+85e2a8b0ad801041bf4133aa3cfbbe7d,RJ,rio de janeiro,22,3,13.64,6.43,100.0,10.64,4.32,4054.86,396.17,Seller Dispatch Bottleneck
+e1faa0055bd9e22d1fca7ccbe0953c35,SP,ribeirao preto,272,37,13.6,3.52,10.66,11.69,4.19,53256.45,7200.1,SLA Too Tight / Normal
+3f4267463192e787af32dce1b46c6090,SP,ribeirao preto,462,62,13.42,2.02,0.65,11.86,4.15,88970.17,13108.49,SLA Too Tight / Normal
+c10ac7252aa2c28654243c6118fd5f5f,SP,guarulhos,38,5,13.16,1.79,0.0,13.15,4.18,7647.89,860.14,Carrier Transit Bottleneck
+c01c21f6d0ad82bd24794baabe6cdada,SP,guarulhos,69,9,13.04,1.68,0.0,13.31,4.28,13170.23,1757.58,Carrier Transit Bottleneck
+1e7c03e194ec2eee459b7da261d85608,SP,ribeirao preto,23,3,13.04,2.14,4.35,12.97,4.13,4281.02,627.93,Carrier Transit Bottleneck
+2210540f37bba4922bbc6523a5c40ee8,SP,guarulhos,125,16,12.8,2.99,4.8,11.05,4.39,25895.03,2913.66,SLA Too Tight / Normal
+db0d58873fa8f7ec5ded7f010fe97b0d,SP,sao paulo,40,5,12.5,3.37,10.0,10.41,4.15,7221.57,1072.86,SLA Too Tight / Normal
+1ed041eec42b20e88a6d45a2ef5a1a56,SP,guarulhos,243,29,11.93,2.67,3.7,11.16,4.19,49221.62,5089.39,SLA Too Tight / Normal
+61cebc2f7f10db050d21b39254bcf4ac,SP,santos,580,69,11.9,1.59,0.69,11.44,4.31,113298.0,13634.31,SLA Too Tight / Normal
+a60e9c58706d14c16c3d011d62ba7953,SP,guarulhos,17,2,11.76,2.59,5.88,11.93,4.47,3248.85,324.41,SLA Too Tight / Normal
+5c2cfff799d0c44e4cb32ce7d9fa183f,SP,sao paulo,162,19,11.73,2.4,0.62,11.76,4.19,33587.59,3863.66,SLA Too Tight / Normal
+fba297d1c28948846380b95a7e4ad89a,MG,uberlandia,258,29,11.24,2.84,3.49,11.48,4.21,49935.1,5783.66,SLA Too Tight / Normal
+5312d7094876635d25f56dfcf387ccfb,SP,sao paulo,37,4,10.81,3.72,8.11,10.74,4.19,7654.71,834.88,SLA Too Tight / Normal
+f63d9b9bc8deee381b14947e02bec4c4,SP,campinas,160,17,10.62,3.19,8.12,11.59,4.34,34236.01,4612.27,SLA Too Tight / Normal
+e24c4afde890bcae2a3ba609835f2328,SP,ribeirao preto,174,17,9.77,3.1,4.6,10.57,4.24,34287.04,3626.12,SLA Too Tight / Normal
+3099d57c5208db88736ceb160c408749,PR,londrina,106,10,9.43,2.2,0.94,11.29,4.42,19420.19,1886.02,SLA Too Tight / Normal
+4403fdf08c95763917f166f32b8ae7cb,SP,santos,33,3,9.09,3.33,9.09,8.6,4.45,6504.81,518.68,SLA Too Tight / Normal
+83d1ae3336909743b49708725256fdb5,SP,sao paulo,22,2,9.09,2.75,9.09,11.66,4.27,3922.63,359.7,SLA Too Tight / Normal
+922cdc0fd4415a4f2762d26dc6ea97fd,MG,contagem,98,8,8.16,2.16,1.02,12.63,4.24,19586.38,1807.57,Carrier Transit Bottleneck
+0fd61748c1ff795cec33143f423f1bee,SP,campinas,38,3,7.89,1.82,0.0,10.49,4.37,6009.78,520.91,SLA Too Tight / Normal
+5fc23f63f0c30adc0bf9942879cb5eaa,MG,belo horizonte,77,6,7.79,2.21,2.6,11.34,4.34,13916.98,1218.36,SLA Too Tight / Normal
+7f8658c1770e55e84179637a0c4485a8,SP,sao paulo,77,6,7.79,2.2,2.6,9.34,4.51,13944.47,1471.43,SLA Too Tight / Normal
+a0fc61e3209c02499742a2d6500a4d8c,SP,campinas,29,2,6.9,3.34,10.34,10.46,4.0,4962.38,273.62,SLA Too Tight / Normal
+c195f936fb390e2ab22543c42dc15aa3,SP,guarulhos,67,4,5.97,2.31,0.0,9.51,4.54,11509.14,486.53,SLA Too Tight / Normal
+9812c74501abc7ed71c80b2e65c65ab3,SP,santos,63,2,3.17,1.82,1.59,10.08,4.37,12599.01,299.32,SLA Too Tight / Normal

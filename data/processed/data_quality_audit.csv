@@ -1,0 +1,10 @@
+table_name,row_count,column_count,null_cells,null_pct,duplicate_pk_rows,full_duplicate_rows,date_min,date_max,validation_status,notes
+orders,24000,8,1349,0.7,0,0,2017-01-01,2018-08-29,PASS,Clean — no anomalies detected
+order_items,27690,7,0,0.0,0,0,2017-01-05,2018-09-05,PASS,Clean — no anomalies detected
+order_payments,25888,5,0,0.0,0,0,N/A,N/A,PASS,Clean — no anomalies detected
+order_reviews,24060,7,30574,18.15,60,0,2017-01-05,2018-10-29,WARN (Handled),60 duplicate keys deduplicated/ranked in ETL; 18.2% null cells (expected for comments/undelivered)
+customers,24000,5,0,0.0,0,0,N/A,N/A,PASS,Clean — no anomalies detected
+sellers,140,4,0,0.0,0,0,N/A,N/A,PASS,Clean — no anomalies detected
+products,800,9,14,0.19,0,0,N/A,N/A,PASS,Clean — no anomalies detected
+geolocation,3261,5,0,0.0,658,0,N/A,N/A,WARN (Handled),658 duplicate keys deduplicated/ranked in ETL
+product_category_translation,15,2,0,0.0,0,0,N/A,N/A,PASS,Clean — no anomalies detected
